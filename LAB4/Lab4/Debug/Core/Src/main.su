@@ -1,0 +1,17 @@
+main.c:73:13:printEvent	96	static
+main.c:84:13:timePrint10ms	48	static
+main.c:94:13:timeout850ms	8	static
+main.c:95:13:neverRun	8	static
+main.c:102:5:main	16	static
+main.c:176:6:SystemClock_Config	72	static
+main.c:213:13:MX_TIM2_Init	32	static
+main.c:258:13:MX_USART1_UART_Init	8	static
+main.c:291:13:MX_GPIO_Init	32	static
+main.c:318:6:ledRedOneShot	8	static
+main.c:323:6:ledYellowToggle	8	static
+main.c:328:6:ledGreenToggle	8	static
+main.c:333:6:ledAquaToggle	8	static
+main.c:338:6:ledBlueToggle	8	static
+main.c:343:6:ledPinkToggle	8	static
+main.c:350:6:HAL_TIM_PeriodElapsedCallback	16	static
+main.c:362:6:Error_Handler	4	static,ignoring_inline_asm
